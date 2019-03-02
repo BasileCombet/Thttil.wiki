@@ -17,7 +17,7 @@ Python is an interpreted language, meaning that the extension of Thttil is simpl
 Also python is an intuitive language, this is recommended for beginners.  
 Performance-wise Python is quite slow compared to other implementations.  
 
-Overall you should use Python as your host language if you wan to create quick prototypes for your application, learn how to use Thttil or just experiment the possibilities offered by Thttil.
+Overall you should use Python as your host language if you wan to create quick prototypes for your application, learn how to use Thttil or just experiment the possibilities offered by Thttil.  
 Note: Python is cross-platform
 
 ### Setup 
